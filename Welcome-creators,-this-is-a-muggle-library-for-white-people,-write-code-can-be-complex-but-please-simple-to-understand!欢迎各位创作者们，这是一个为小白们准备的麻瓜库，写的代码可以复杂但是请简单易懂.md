@@ -1,0 +1,12 @@
+Welcome to the The-Appendix-of-a-Fool wiki!
+For example.
+1+1=2
+一个物体加上一个物体变得到二
+A natural number is a number that can be counted one by one, and in order to make it clear where it begins, we specify that 1 is a natural number, and we also specify that the successor of any natural number is also a natural number, and the so-called successor is the next number, and we call the successor of 1 2, the successor of 2 3, the successor of 3 4, and so on - Then addition is the process of combining several sets and counting them again in this way of finding successors. So "1+1=2" is the definition of "2", which is the same as saying "the successor of 1 is called 2".
+But counting can also lead to accidents - if you count on a dial, you'll find that 12 is succeeded by 1, and you'll never get to 13 - so to rule that out, let's go ahead and stipulate that 1 is not succeeded by a natural number.
+There are worse cases, if we are playing Indian Snakes and Ladders chess and happen to go to the head of the snake or the leg of the ladder, we can jump directly to another position - this is equivalent to a number having two possible successors, 28 may be succeeded by 29 or 84, or two different numbers having the same successor, 34 may be the the successor of 33, or it may be the successor of 54 - to rule out such cases, we have specified that different natural numbers have different successors.
+But picking up a ruler, we see that there is still 0.5 between 1 and 2, and 3.6 between 3 and 4 - yes, why must two adjacent natural numbers differ by 1?
+It's to ensure that the natural numbers are unified in their properties, and our fifth rule gets a little more complicated: if assigning a property to a natural number allows the successor of that natural number to have that property as well, and 1 does have that property, then all natural numbers will have that property.
+For example, if one recognizes that the square of a natural number is not less than itself, one has to recognize that the square of the natural number's successor is also not less than itself, and if the square of 1 is indeed not less than itself, then the square of all natural numbers is not less than itself, and then the square of all natural numbers is not less than itself.
+
+Translated with DeepL.com (free version)
